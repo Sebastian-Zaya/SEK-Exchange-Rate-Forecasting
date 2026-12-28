@@ -4,4 +4,4 @@ A MATLAB implementation of an Autoregressive Distributed Lag model with Bayesian
 
 main_paper.m — MATLAB code for the BVS Gibbs sampler and forecasting evaluation.   
 Data_Sweden.xlsx — Monthly macroeconomic and external shock dataset (1998–2026).   
-forecasting.SEK.pdf — Full research paper and empirical results.   
+Forecasting_SEK.pdf — Full report on the SEK/USD Bayesian forecasting model  
